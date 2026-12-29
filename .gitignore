@@ -1,7 +1,8 @@
 # The game itself is © 1997 Scott Bias and is not redistributed here.
-# Put your own copy in HvyCom95/ to run the tools.
+# Put your own copy in HvyCom95/ to run the tools (see README.md).
 /HvyCom95/
 /dosbox.conf
+/HeavyCombat.zip
 
 # Unpublished blog post draft
 /reverse-engineering-a-game-from-my-childhood.md

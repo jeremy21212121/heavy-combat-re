@@ -91,15 +91,16 @@ I directed the work, reviewed it and wrote up the results; an AI coding agent di
 
 ## Reproducing
 
-You need Python 3 with `capstone` and `Pillow`, and your own copy of the game.
+You need Python 3 with `capstone` and `Pillow`, and your own copy of the game. The game's page on the Internet Archive is stream-only (it plays in the browser there, but there is no download button), so the direct link to its zip is used below. Unzipping it in the repository root creates the `HvyCom95/` folder that the tools expect.
 
 ```bash
 git clone https://github.com/jeremy21212121/heavy-combat-re
 cd heavy-combat-re
 python3 -m pip install capstone pillow
 
-# Put the game files (HC.EXE and its data files) in HvyCom95/
-# The shareware package is on the Internet Archive: https://archive.org/details/msdos_Heavy_Combat_1995
+# The game is not in this repository. Download it and unzip it right here.
+curl -L -o HeavyCombat.zip "https://cors.archive.org/cors/msdos_Heavy_Combat_1995/Heavy_Combat_1995.zip"
+unzip HeavyCombat.zip        # creates HvyCom95/ (HC.EXE and its data files)
 
 cd analysis
 python3 -I linear.py          # disasm_linear.txt
