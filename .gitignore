@@ -1,0 +1,23 @@
+# The game itself is © 1997 Scott Bias and is not redistributed here.
+# Put your own copy in HvyCom95/ to run the tools.
+/HvyCom95/
+/dosbox.conf
+
+# Unpublished blog post draft
+/reverse-engineering-a-game-from-my-childhood.md
+
+# Regenerable from the game files (see analysis/REPORT.md, section 9) or bulky
+# machine-generated output
+/analysis/export/pcx/
+/analysis/export/sound/
+/analysis/export/sprites/
+/analysis/ghidra_proj/
+/analysis/ghidra_listing.txt
+/analysis/ghidra_run*.log
+/analysis/disasm_linear.txt
+
+__pycache__/
+*.pyc
+
+# Editor / office lock files
+.~lock.*#

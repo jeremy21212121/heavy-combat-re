@@ -1,0 +1,430 @@
+seg   : off     size     W-cnt R-cnt functions (W=write, r=read)
+10978:('idx', 'di - 0x5258')  word     w= 1 r= 1  08CAr 0C90W
+10978:('idx', 'si')  byte     w= 0 r=10  390Ar 3993r 3A23r 3B3Cr 3BC5r 3E32r 3EE8r 48B5r 4951r 5C4Br
+10978:('idx', 'si - 0x5808')  byte     w= 0 r= 1  3AACr
+10978:AD3E  word     w= 2 r= 0  103BW 3687W
+10978:AD40  word     w= 1 r= 0  103BW
+10978:AD42  word     w= 1 r= 0  103BW
+10978:AD44  word     w= 3 r= 0  103BW 6787W 688CW
+10978:AD46  word     w= 2 r= 0  103BW 6787W
+10978:AD48  word     w= 0 r= 1  4230r
+10978:AD4A  word     w= 0 r= 1  4230r
+10978:AD4C  word     w= 0 r= 1  4230r
+10978:AD4E  word     w= 3 r= 0  103BW 4230W 688CW
+10978:AD50  word     w= 1 r= 1  3AACr 4230W
+10978:AD64  word     w= 0 r= 1  4C7Fr
+10978:AD66  word     w= 0 r= 2  522Dr 5420r
+10978:AD68  word     w= 0 r= 4  36BFr 3717r 4C7Fr 4F71r
+10978:AD6A  word     w= 0 r= 1  4D32r
+10978:AD6E  word     w= 0 r= 3  384Fr 4C7Fr 5420r
+10978:AD70  word     w= 0 r= 3  16D3r 17BFr 3884r
+10978:AD72  word     w= 0 r= 3  16D3r 17BFr 3884r
+10978:AD74  word     w= 0 r= 3  16D3r 17BFr 3884r
+10978:AD76  word     w= 0 r= 1  5420r
+10978:AD78  word     w= 0 r= 1  3E32r
+10978:AD7A  word     w= 0 r= 3  384Fr 4C7Fr 5420r
+10978:AD7C  word     w= 0 r= 2  5420r 6122r
+10978:AD7E  word     w= 0 r= 2  4C7Fr 5420r
+10978:AD80  word     w= 0 r= 3  16D3r 17BFr 3884r
+10978:AD82  word     w= 0 r= 3  384Fr 4C7Fr 5420r
+10978:AD84  word     w= 0 r= 3  16D3r 17BFr 3884r
+10978:AD86  word     w= 0 r= 1  5420r
+10978:AD88  word     w= 0 r= 1  625Er
+10978:AD8A  word     w= 0 r= 1  688Cr
+10978:AD8C  word     w= 0 r= 2  375Cr 688Cr
+10978:AD8E  word     w= 0 r= 2  4C7Fr 5420r
+10978:AD90  word     w= 0 r= 3  16D3r 17BFr 3884r
+10978:AD92  word     w= 0 r= 1  61C7r
+10978:AD94  word     w= 0 r= 2  4C7Fr 5420r
+10978:AD96  word     w= 0 r= 2  4C7Fr 5420r
+10978:AD98  word     w= 0 r= 2  4C7Fr 5420r
+10978:AD9A  word     w= 0 r= 1  36BFr
+10978:AD9C  word     w= 0 r= 1  3717r
+10978:AD9E  word     w= 0 r= 1  4F71r
+10978:ADA0  word     w= 0 r= 1  4F71r
+10978:ADA2  word     w= 0 r= 2  3687r 4D32r
+10978:ADA4  word     w= 0 r= 1  688Cr
+10978:ADA6  word     w= 0 r= 1  3993r
+10978:ADA8  word     w= 3 r= 0  103BW 5420W 688CW
+10978:ADAA  word     w= 3 r= 0  103BW 36BFW 688CW
+10978:ADAC  word     w= 8 r= 0  103BW 23F7W 27A3W 4E59W 4EB4W 4F0FW 4F71W 4FBDW
+10978:ADAE  word     w= 4 r= 0  103BW 4F71W 4FBDW 688CW
+10978:ADB0  word     w= 2 r= 6  2A43r 314Fr 329Br 5126r 5420W 6082r 61C7W
+10978:ADB2  word     w= 3 r= 0  103BW 5420W 688CW
+10978:ADB4  word     w= 4 r= 0  103BW 5420W 61C7W 688CW
+10978:ADB6  word     w= 2 r= 4  103BW 4951r 4FBDr 5420r 688CW
+10978:ADB8  word     w= 2 r= 3  375CW 3791r 688Cr
+10978:ADBA  word     w= 4 r= 0  103BW 375CW 3791W 688CW
+10978:ADBC  word     w= 3 r= 1  103BW 3BC5r 5420W 625EW
+10978:ADBE  word     w= 4 r= 0  103BW 5420W 625EW 688CW
+10978:ADC0  word     w= 2 r= 0  5420W 625EW
+10978:ADC2  word     w= 1 r= 1  5420W 625Er
+10978:ADC4  word     w= 2 r= 0  5420W 625EW
+10978:ADC6  word     w= 1 r= 1  5420W 625Er
+10978:ADC8  word     w= 2 r= 1  5420W 625EW
+10978:ADCA  word     w= 2 r= 1  5420W 625EW
+10978:ADCC  word     w= 2 r= 4  2A86r 5188r 5420W 60CFr 625EW
+10978:ADCE  word     w= 3 r= 0  103BW 5420W 688CW
+10978:ADD0  word     w= 4 r= 1  103BW 5420W 6122W 688Cr
+10978:ADD2  word     w= 2 r= 4  2AC9r 50CBr 5420W 5FA5r 6122W
+10978:ADD4  word     w= 1 r= 0  5420W
+10978:ADD6  word     w= 1 r= 0  5420W
+10978:ADD8  word     w= 3 r= 0  103BW 5420W 688CW
+10978:ADDA  word     w= 4 r= 0  103BW 5420W 5CD4W 688CW
+10978:ADDC  word     w= 4 r= 6  2B56r 30AAr 4A0EW 4A2Fr 5083W 5420r 5CD4r
+10978:ADDE  word     w= 2 r= 0  5420W 5CD4W
+10978:ADE0  word     w= 1 r= 1  5420W 5CD4r
+10978:ADE2  word     w= 2 r= 0  5420W 5CD4W
+10978:ADE4  word     w= 1 r= 1  5420W 5CD4r
+10978:ADE6  word     w= 2 r= 1  5420W 5CD4W
+10978:ADE8  word     w= 1 r= 1  5420W 5CD4r
+10978:ADEA  word     w= 3 r= 0  103BW 5420W 688CW
+10978:ADEC  word     w= 2 r= 1  103BW 3884W 688Cr
+10978:ADEE  word     w= 3 r= 0  103BW 3884W 688CW
+10978:ADF0  word     w= 5 r= 1  0000W 103BW 37D8W 3E32W 5BD6r
+10978:ADF2  word     w= 2 r= 1  5420W 6375W
+10978:ADF4  word     w= 1 r= 1  5420W 6375r
+10978:ADF6  word     w= 2 r= 0  5420W 6375W
+10978:ADF8  word     w= 1 r= 0  5420W
+10978:ADFA  word     w= 2 r= 0  5420W 6375W
+10978:ADFC  word     w= 1 r= 1  5420W 6375r
+10978:ADFE  word     w= 1 r= 3  30FEr 4A85W 6375r 688Cr
+10978:AE00  word     w= 3 r= 3  0000W 2BE1r 4A50W 4A6AW 4A85r 4D81r
+10978:AE02  word     w= 0 r= 1  4A85r
+10978:AE04  word     w=10 r= 0  342DW 36BFW 3717W 4C7FW 4D32W 4DBBW 4E03W 4F71W 5420W 5BD6W
+10978:AE06  word     w= 3 r= 0  4C7FW 4D32W 5420W
+10978:AE08  word     w= 7 r= 0  36BFW 3717W 4C7FW 4D32W 4F71W 5420W 5BD6W
+10978:AE0A  word     w= 7 r= 1  36BFW 3717W 4C7FW 4D32W 4F71W 5420W 5BD6r 688CW
+10978:AE0C  word     w= 9 r= 2  3687W 36BFW 3717W 384FW 48B5r 4951r 4C7FW 4D32W 4F71W 5420W 5BD6W
+10978:AE0E  word     w= 6 r= 1  36BFW 3717W 4C7FW 4D32W 4F71W 5420W 5BD6r
+10978:AE10  word     w= 4 r=13  0000r 23F7r 2635r 27A3r 342Dr 3687W 485FW 4879W 4894r 4DBBr 4E03r 4E59r 4EB4r 4F0Fr 4FBDW 51E3r 57F5r
+10978:AE12  word     w= 2 r= 1  3687W 4894r 4FBDW
+10978:AE14  word     w= 1 r= 4  3791r 4894W 48B5r 4951r 5420r
+10978:AE16  word     w=10 r= 1  0000W 103BW 384FW 3884W 4C7FW 5420W 5CD4W 6787W 683BW 688Cr
+10978:AE18  word     w=11 r= 0  103BW 36BFW 3717W 37D8W 48B5W 4C7FW 4D32W 4F71W 5420W 5BD6W 688CW
+10978:AE1A  word     w= 4 r= 0  103BW 5420W 6375W 688CW
+10978:AE1C  word     w=12 r= 2  0000W 103BW 342DW 3687W 36BFW 3717W 3791W 4DBBW 4E03W 4F0FW 51E3r 57F5r 5BD6W 688CW
+10978:AE1E  word     w=17 r= 0  0000W 103BW 23F7W 27A3W 342DW 3687W 36BFW 3717W 4D32W 4DBBW 4E03W 4E59W 4EB4W 4F0FW 4F71W 5BD6W 688CW
+10978:AE20  word     w= 4 r= 1  103BW 37D8W 3884r 5420W 6787W
+10978:AE22  word     w= 5 r= 1  103BW 37D8W 3884r 4C7FW 5420W 6787W
+10978:AE24  word     w= 5 r= 1  103BW 37D8W 3884r 4C7FW 5420W 6787W
+10978:AE26  word     w= 5 r= 1  103BW 37D8W 3884r 4C7FW 5420W 6787W
+10978:AE28  word     w= 4 r= 1  103BW 37D8W 3884r 5420W 6787W
+10978:AE2A  word     w= 3 r= 0  103BW 37D8W 5420W
+10978:AE2C  word     w=12 r= 1  103BW 342DW 3687W 36BFW 3717W 4C7FW 4D32W 4DBBW 4E03W 4F71W 5BD6W 688Cr
+10978:AE2E  word     w= 2 r= 0  103BW 688CW
+13765:('idx', 'di')  byte     w= 4 r= 0  1C62W 4366W 4951W 657AW
+13765:('idx', 'si')  dword    w= 0 r= 1  6467r
+17765:('idx', 'di')  byte/dword/word w=22 r= 1  13EAW 1D8DW 244EW 34A3W 3561W 35FEW 390AW 3993W 3AACW 3B3CW 3BC5W 3DA9W 3E32W 3EE8W 4291W 48B5W 5A90W 5B4DW 5C4BW 5D98W 6467r 64ADW 6767W
+17765:('idx', 'si')  byte/dword w= 1 r= 2  1D4EW 6445r
+21765:('idx', 'si')  byte     w= 0 r= 1  1599r
+21765:E7BE  word     w= 1 r= 1  4423W
+21765:E7DE  word     w= 1 r= 1  443FW
+21765:E7FE  word     w= 1 r= 1  445BW
+21765:E81E  word     w= 1 r= 1  4477W
+21765:E83E  word     w= 1 r= 1  4493W
+21765:E85E  word     w= 1 r= 1  44AFW
+25485:FCB3  word     w= 1 r= 1  44CBW
+25485:FCD3  word     w= 1 r= 1  4511W
+25485:FCF1  word     w=13 r= 0  05B9W 103BW 17BFW 452DW 4578W 45A3W 45E1W 460CW 4637W 4662W 468DW 46B8W 46E3W
+25485:FCF3  word     w= 1 r= 1  4558W
+25485:FD13  word     w= 1 r= 1  470EW
+29536:971C  word     w= 1 r= 1  472AW
+29536:973C  word     w= 1 r= 1  4746W
+29536:975C  word     w= 1 r= 1  4762W
+29536:977C  word     w= 1 r= 1  477EW
+29536:979C  word     w= 1 r= 1  47BEW
+29536:97BC  word     w= 1 r= 1  47E2W
+29536:97DC  word     w= 1 r= 1  479AW
+2990:('idx', 'si - 0xdd0')  byte     w= 0 r= 3  0000r 07D2r 3DA9r
+2990:('idx', 'si - 0x66e')  byte     w= 2 r= 2  0000W 085Fr 08CAW
+2990:('idx', 'si - 0x657')  byte     w= 1 r= 0  0000W
+2990:('idx', 'si - 0x640')  byte     w= 1 r= 0  0000W
+2990:('idx', 'si - 0x629')  byte     w= 1 r= 0  0000W
+2990:('idx', 'di - 0x525')  byte     w= 0 r= 1  0000r
+2990:('idx', 'bx - 0x434')  byte     w= 1 r= 0  0000W
+2990:('idx', 'si - 0x434')  byte     w= 0 r= 1  0000r
+2990:('idx', 'di - 0x42d')  byte     w= 0 r= 1  0000r
+2990:('idx', 'di - 0x66e')  byte     w= 2 r= 1  08CAW 0C90r
+2990:('idx', 'si - 0x612')  byte     w= 0 r= 1  08CAr
+2990:('idx', 'si - 0x688')  byte     w= 0 r= 1  08CAr
+2990:('idx', 'si')  byte/word w= 1 r= 4  08CAW 0C90r 651Fr 657Ar 65C3r
+2990:('idx', 'di - 0x5e4')  word     w= 1 r= 1  08CAr 0C90W
+2990:('idx', 'si - 0x5bf0')  byte     w= 0 r= 4  1479r 1508r 1D8Dr 5D98r
+2990:('idx', 'si - 0x557')  word     w= 0 r= 2  1E20r 1F23r
+2990:('idx', 'di - 0x56b')  word     w= 0 r= 2  3C82r 3CF6r
+2990:('idx', 'bx - 0x52ae')  word     w= 0 r= 1  688Cr
+2990:AD3E  word     w= 1 r= 0  688CW
+2990:AD40  word     w= 1 r= 0  688CW
+2990:AD42  word     w= 1 r= 1  688CW
+2990:AD44  word     w= 1 r= 0  688CW
+2990:ADBC  word     w= 1 r= 0  625EW
+2990:AE16  word     w= 1 r= 0  688CW
+2990:AE1C  word     w= 1 r= 0  688CW
+2990:AE1E  word     w= 1 r= 0  688CW
+2990:F591  word     w= 1 r= 0  1BB0W
+2990:F62A  word     w= 1 r= 0  5936W
+2990:FA05  word     w= 2 r= 2  08CAW 0C90r
+2990:FA07  word     w= 1 r= 2  076Cr 08CAW
+2990:FA09  word     w= 1 r= 1  076Cr 07B2W
+2990:FA0B  byte     w= 1 r= 1  076CW
+2990:FA0C  word     w= 1 r= 1  05B9W 1508r
+2990:FA0E  word     w= 4 r= 1  0597W 05B9W 08CAW 0C90W 1508r
+2990:FA10  word     w= 2 r= 0  0000W 103BW
+2990:FA12  word     w= 1 r= 0  0000W
+2990:FA14  word     w= 6 r= 1  0000W 103BW 17BFW 2048W 37D8W 688CW
+2990:FA16  word     w= 1 r= 1  17BFW 1ABBr
+2990:FA18  word     w= 2 r= 9  0000W 103BW 2335r 2755r 329Br 5E51r 5E8Er 5EDAr 5FA5r 6082r 60CFr
+2990:FA1A  word     w= 2 r= 0  0000W 103BW
+2990:FA1C  word     w= 3 r= 0  103BW 5EDAW 5F1DW
+2990:FA1E  word     w= 4 r= 0  103BW 329BW 5FF2W 60CFW
+2990:FA20  byte     w= 5 r= 1  103BW 329BW 5FA5W 5FF2r 6082W 60CFW
+2990:FA21  word     w= 7 r= 0  103BW 329BW 5FA5W 5FF2W 6082W 60CFW 688CW
+2990:FA23  word     w= 5 r= 1  329BW 5FA5W 5FF2W 6082r 60CFW
+2990:FA25  word     w= 4 r= 1  329BW 5FA5W 5FF2r 6082W 60CFW
+2990:FA27  word     w= 5 r= 0  329BW 5FA5W 5FF2W 6082W 60CFW
+2990:FA29  word     w= 5 r= 0  329BW 5FA5W 5FF2W 6082W 60CFW
+2990:FA2B  word     w= 4 r= 1  329BW 5FA5W 5FF2r 6082W 60CFW
+2990:FA2D  word     w= 6 r= 0  103BW 5E51W 5E8EW 5EDAW 5F1DW 688CW
+2990:FA2F  word     w= 4 r= 1  5E51W 5E8EW 5EDAW 5F1DW
+2990:FA31  word     w= 3 r= 1  5E51W 5E8EW 5EDAW 5F1Dr
+2990:FA33  word     w= 4 r= 0  5E51W 5E8EW 5EDAW 5F1DW
+2990:FA35  word     w= 4 r= 0  5E51W 5E8EW 5EDAW 5F1DW
+2990:FA37  word     w= 3 r= 1  5E51W 5E8EW 5EDAW 5F1Dr
+2990:FA39  word     w= 4 r= 0  103BW 2335W 2383W 688CW
+2990:FA3B  word     w= 4 r= 2  2335W 2383W 2755r 27FEW
+2990:FA3D  word     w= 2 r= 2  2335W 2383r 2755W 27FEr
+2990:FA3F  word     w= 4 r= 0  2335W 2383W 2755W 27FEW
+2990:FA41  word     w= 4 r= 0  2335W 2383W 2755W 27FEW
+2990:FA43  word     w= 2 r= 2  2335W 2383r 2755W 27FEr
+2990:FA45  word     w= 3 r= 5  0000W 1CF3r 1E20r 6674W 6716r 688Cr
+2990:FA47  word     w= 7 r= 0  103BW 1BB0W 2335W 2755W 5936W 625EW 688CW
+2990:FA49  word     w= 6 r= 0  103BW 58A1W 5A49W 6122W 61C7W 688CW
+2990:FA4B  word     w= 6 r= 0  103BW 2335W 2755W 5936W 625EW 688CW
+2990:FA4D  word     w= 4 r= 2  0000r 103BW 1B29W 1E20W 1F23r
+2990:FA4F  word     w=15 r= 6  103BW 1B29W 1F23r 2048W 2B0Cr 2B97W 2C14W 3192W 3209W 3255W 3C82W 4117r 4172W 41CAW 4230W 427Cr 5420W 683Br 688CW
+2990:FA51  word     w= 3 r= 1  0000W 103BW 1CF3r 1F23W
+2990:FA53  word     w=10 r=10  103BW 2B0CW 2B97r 2C14W 3192r 3209W 3255r 3CF6W 4117r 4172W 41CAr
+2990:FA55  byte     w= 3 r= 0  0000W 103BW 688CW
+2990:FA56  byte     w= 3 r= 0  0000W 103BW 688CW
+2990:FA57  word     w= 6 r= 0  0000W 103BW 1B29W 1BB0W 1F23W 688CW
+2990:FA59  word     w= 1 r= 2  0000W 640Dr
+2990:FA5B  word     w= 2 r= 1  103BW 661EW
+2990:FA5D  word     w= 1 r= 1  0000W 651Fr
+2990:FA5F  byte     w= 4 r= 1  0000W 103Br 5CD4W 688CW
+2990:FA60  byte     w= 1 r= 1  17BFW
+2990:FABD  word     w= 2 r= 1  1D8Dr 1E20W 1F23W
+2990:FABF  word     w= 2 r= 1  1D8Dr 1E20W 1F23W
+2990:FAC1  word     w= 2 r= 0  103BW 1F23W
+2990:FAC3  word     w= 1 r= 1  1CF3W 1D4Er
+2990:FAC5  word     w= 0 r= 2  1E20r 1F23r
+2990:FAC7  word     w= 0 r= 2  1E20r 1F23r
+2990:FAC9  word     w= 0 r= 2  1E20r 1F23r
+2990:FACB  word     w= 3 r= 2  103BW 1E20W 1F23r
+2990:FACD  word     w= 3 r= 2  103BW 1E20W 1F23r
+2990:FACF  word     w= 3 r= 2  103BW 1E20W 1F23r
+2990:FAE0  byte     w= 5 r= 0  0000W 05B9W 103BW 2048W 37D8W
+31968:('idx', 'si + 0x1540')  byte     w= 0 r= 2  13EAr 1628r
+31968:3097  word     w= 1 r= 1  47FEW
+31968:30B7  word     w= 1 r= 1  4818W
+31968:30D7  word     w= 1 r= 1  4845W
+31968:FA10  word     w= 1 r= 0  17BFW
+31968:FA16  word     w= 1 r= 0  17BFW
+40960:('idx', 'si')  byte     w= 1 r= 2  076CW 6674r 6716r
+40960:('idx', 'di')  byte/dword/word w=12 r= 2  07D2W 1479W 1508W 1599W 1628W 17BFW 1ABBW 3A23r 6445W 6492r 65C3W 6674W 6716W
+64:0017  byte     w= 0 r= 1  0000r
+7020:('idx', 'di - 0x9e4')  word     w= 1 r= 1  08CAr 0C90W
+7020:('idx', 'di - 0xa63')  word     w= 1 r= 1  08CAr 0C90W
+7020:('idx', 'di - 0xa43')  word     w= 1 r= 1  08CAr 0C90W
+7020:('idx', 'di - 0xadb')  word     w= 1 r= 1  08CAr 0C90W
+7020:('idx', 'di - 0xa7f')  word     w= 1 r= 1  08CAr 0C90W
+7020:('idx', 'di - 0xa99')  word     w= 1 r= 1  08CAr 0C90W
+7020:('idx', 'si - 0x78d8')  byte     w= 0 r= 5  1C62r 244Er 34A3r 3561r 35FEr
+7020:('idx', 'bx - 0xaf1')  byte     w= 0 r= 1  2048r
+7020:('idx', 'bx - 0xb01')  byte     w= 0 r= 1  2048r
+7020:('idx', 'bx - 0xb11')  byte     w= 0 r= 1  2048r
+7020:('idx', 'bx - 0xaa9')  word     w= 0 r= 1  2635r
+7020:('idx', 'bx - 0xab9')  word     w= 0 r= 1  28E9r
+7020:('idx', 'si')  byte     w= 0 r= 4  4291r 4366r 5A90r 5B4Dr
+7020:('idx', 'bx - 0x8b4')  word     w= 1 r= 1  4B94W
+7020:('idx', 'bx - 0x8da')  word     w= 0 r= 1  4B94r
+7020:('idx', 'bx - 0x8fc')  word     w= 0 r= 1  4B94r
+7020:('idx', 'bx - 0x920')  word     w= 0 r= 1  688Cr
+7020:('idx', 'bx - 0x90e')  word     w= 0 r= 1  688Cr
+7020:('idx', 'bx - 0x944')  word     w= 0 r= 1  688Cr
+7020:('idx', 'bx - 0x932')  word     w= 0 r= 1  688Cr
+7020:('idx', 'bx - 0x968')  word     w= 0 r= 1  688Cr
+7020:('idx', 'bx - 0x956')  word     w= 0 r= 1  688Cr
+7020:F4ED  word     w= 4 r= 1  08CAr 0C90W 2048W 2176W 2D76W
+7020:F51F  word     w= 1 r= 1  2048W
+7020:F521  word     w= 1 r= 0  103BW
+7020:F523  word     w= 2 r= 1  103BW 2048W
+7020:F525  word     w= 5 r= 0  28E9W 2960W 2B0CW 2B97W 2C14W
+7020:F527  word     w= 2 r= 1  28E9W 2960W
+7020:F529  word     w= 5 r= 0  28E9W 2960W 2B0CW 2B97W 2C14W
+7020:F52B  word     w= 5 r= 1  28E9W 2960W 2B0Cr 2B97W 2C14W
+7020:F52D  word     w= 5 r= 1  28E9W 2960W 2B0Cr 2B97W 2C14W
+7020:F52F  word     w= 2 r= 1  28E9W 2960W
+7020:F531  word     w=12 r= 0  08CAW 0C90W 103BW 28E9W 2960W 4AC7W 5420W 5CD4W 6122W 61C7W 625EW 688CW
+7020:F533  word     w= 5 r= 0  08CAW 0C90W 103BW 2048W 688CW
+7020:F537  word     w= 1 r= 7  28E9W 2960r 2A43r 2A86r 2AC9r 2B56r 2BE1r 4AC7r
+7020:F539  word     w=11 r= 0  103BW 28E9W 2960W 2A43W 2A86W 2AC9W 2B0CW 2B56W 2B97W 2BE1W 2C14W
+7020:F53B  word     w= 1 r= 1  28A8W 28E9r
+7020:F53D  word     w= 1 r= 1  28A8W 2960r
+7020:F53F  word     w= 1 r= 2  28A8W 28E9r 2960r
+7020:F541  word     w= 1 r= 1  28A8W 2B97r
+7020:F543  word     w= 1 r= 1  28A8W 2C14r
+7020:F545  word     w= 1 r= 1  28A8W 2B0Cr
+7020:F567  word     w= 1 r= 0  2635W
+7020:F569  word     w= 2 r= 0  2635W 26B4W
+7020:F56B  word     w= 1 r= 1  2635W 26B4r
+7020:F56D  word     w= 2 r= 0  2635W 26B4W
+7020:F56F  word     w= 1 r= 1  2635W 26B4r
+7020:F571  word     w= 2 r= 1  2635W 26B4W
+7020:F573  word     w= 1 r= 1  2635W 26B4r
+7020:F577  word     w= 2 r= 3  2635W 26B4r 271CW 2755r 27A3r
+7020:F579  word     w= 5 r= 0  08CAW 0C90W 103BW 2541W 688CW
+7020:F57B  word     w= 6 r= 0  08CAW 0C90W 103BW 2635W 271CW 688CW
+7020:F57D  word     w= 4 r= 0  103BW 2755W 27FEW 688CW
+7020:F57F  word     w= 2 r= 1  103BW 2618W 2635r
+7020:F581  word     w= 1 r= 1  24FDW 2541r
+7020:F583  word     w= 6 r= 0  08CAW 0C90W 103BW 251AW 2541W 688CW
+7020:F585  word     w= 5 r= 0  08CAW 0C90W 103BW 2960W 688CW
+7020:F587  word     w= 1 r= 2  2541r 25B6W 25D5r
+7020:F589  word     w= 2 r= 1  251AW 2541W 25B6r
+7020:F58B  word     w= 1 r= 1  251AW 25B6r
+7020:F58D  word     w= 2 r= 1  1B29W 1BB0W 1C62r
+7020:F58F  word     w= 2 r= 1  1B29W 1BB0W 1C62r
+7020:F591  word     w= 2 r= 0  1B29W 1BB0W
+7020:F593  word     w= 2 r= 0  1B29W 1BB0W
+7020:F595  word     w= 1 r= 1  1B29W 1BB0r
+7020:F597  word     w= 1 r= 1  2176W 2276r
+7020:F599  word     w= 1 r= 1  2176W 2276r
+7020:F59B  word     w= 1 r= 1  2117r 2176W
+7020:F59D  word     w= 5 r= 0  08CAW 0C90W 103BW 2048W 688CW
+7020:F59F  word     w= 7 r= 0  08CAW 0C90W 103BW 2117W 21EEW 2276W 688CW
+7020:F5A1  word     w= 5 r= 0  103BW 2117W 2176W 2276W 23F7W
+7020:F5A3  word     w= 2 r= 3  2117W 21EEr 2276W 2335r
+7020:F5A5  word     w= 3 r= 0  2117W 21EEW 2276W
+7020:F5A7  word     w= 2 r= 1  2117W 21EEr 2276W
+7020:F5A9  word     w= 3 r= 0  2117W 21EEW 2276W
+7020:F5AB  word     w= 2 r= 1  2117W 21EEr 2276W
+7020:F5AD  word     w= 3 r= 1  2117W 21EEW 2276r
+7020:F5AF  word     w= 1 r= 1  2117W 21EEr
+7020:F5B1  word     w= 1 r= 1  3192W
+7020:F5B3  word     w= 1 r= 1  2CEAW 2D76r
+7020:F5B5  word     w= 1 r= 1  2CEAW 2D76r
+7020:F5B7  word     w= 1 r= 1  2CEAW 2D76r
+7020:F5B9  word     w= 1 r= 1  2CEAW 3255r
+7020:F5BB  word     w= 1 r= 1  2CEAW 3209r
+7020:F5BD  word     w=10 r= 0  0C90W 103BW 2CEAW 2D76W 2EF1W 2FB8W 3192W 32F2W 335FW 342DW
+7020:F5BF  word     w= 9 r= 0  103BW 2D76W 2EF1W 2FB8W 30AAW 30FEW 3192W 3209W 3255W
+7020:F5C1  word     w= 9 r= 0  0C90W 103BW 2D76W 2E4BW 2EF1W 314FW 3192W 335FW 61C7W
+7020:F5C3  word     w= 2 r= 0  2D76W 2FB8W
+7020:F5C5  word     w= 1 r= 1  2D76W 2FB8r
+7020:F5C7  word     w= 2 r= 0  2D76W 2FB8W
+7020:F5C9  word     w= 1 r= 1  2D76W 2FB8r
+7020:F5CB  word     w= 2 r= 1  2D76W 2FB8W
+7020:F5CD  word     w= 1 r= 1  2D76W 2FB8r
+7020:F5CF  word     w= 2 r= 2  2D76W 2FB8W 30AAr 30FEr
+7020:F5D1  word     w= 4 r= 0  2D76W 2EF1W 3209W 3255W
+7020:F5D3  word     w= 1 r= 1  2D76W 2EF1r
+7020:F5D5  word     w= 4 r= 0  2D76W 2EF1W 3209W 3255W
+7020:F5D7  word     w= 3 r= 1  2D76W 2EF1r 3209W 3255W
+7020:F5D9  word     w= 4 r= 1  2D76W 2EF1W 3209r 3255W
+7020:F5DB  word     w= 1 r= 1  2D76W 2EF1r
+7020:F5DF  word     w= 3 r= 0  2D76W 2E4BW 3192W
+7020:F5E1  word     w= 1 r= 1  2D76W 2E4Br
+7020:F5E3  word     w= 3 r= 0  2D76W 2E4BW 3192W
+7020:F5E5  word     w= 2 r= 1  2D76W 2E4Br 3192W
+7020:F5E7  word     w= 3 r= 1  2D76W 2E4BW 3192r
+7020:F5E9  word     w= 1 r= 1  2D76W 2E4Br
+7020:F5EB  word     w=10 r= 0  08CAW 0C90W 103BW 2D76W 2E4BW 335FW 5420W 5CD4W 61C7W 688CW
+7020:F5ED  word     w= 7 r= 0  08CAW 0C90W 103BW 2048W 2E4BW 335FW 688CW
+7020:F5EF  word     w= 6 r= 4  2D76W 2EF1W 2FB8W 314Fr 32F2W 335Fr 3407W 342Dr
+7020:F5F1  word     w= 1 r= 1  2D76W 3407r
+7020:F5F3  word     w= 1 r= 3  2E4Br 2EF1r 2FB8r 3407W
+7020:F5F5  byte     w=14 r= 5  08CAr 0C90W 103BW 251AW 2541W 25D5W 26B4W 2D76W 2EF1W 2FB8W 30AAr 30FEW 32F2W 335FW 342DW 34A3W 3561r
+7020:F5F6  word     w= 0 r= 1  4AC7r
+7020:F5F8  word     w= 0 r= 2  4AC7r 572Cr
+7020:F5FA  word     w= 0 r= 1  4B94r
+7020:F5FC  word     w= 0 r= 1  4B94r
+7020:F5FE  word     w= 0 r= 2  4AC7r 522Dr
+7020:F600  word     w= 0 r= 1  522Dr
+7020:F602  word     w= 0 r= 1  4117r
+7020:F604  word     w= 0 r= 1  4172r
+7020:F606  word     w= 0 r= 1  41CAr
+7020:F60A  word     w= 0 r= 2  4AC7r 522Dr
+7020:F60C  word     w= 0 r= 2  522Dr 58A1r
+7020:F60E  word     w= 0 r= 1  41CAr
+7020:F612  word     w= 0 r= 2  4AC7r 522Dr
+7020:F614  word     w= 0 r= 1  5A49r
+7020:F616  word     w= 0 r= 2  4AC7r 522Dr
+7020:F618  word     w= 0 r= 1  522Dr
+7020:F61A  word     w= 0 r= 1  5936r
+7020:F61C  word     w= 2 r= 0  522DW 5936W
+7020:F61E  word     w= 1 r= 1  522DW 5936r
+7020:F620  word     w= 2 r= 0  522DW 5936W
+7020:F622  word     w= 1 r= 1  522DW 5936r
+7020:F624  word     w= 2 r= 1  522DW 5936W
+7020:F626  word     w= 2 r= 1  522DW 5936W
+7020:F628  word     w= 2 r= 3  4EB4r 522DW 5936W 5EDAr
+7020:F62A  word     w= 3 r= 1  103BW 522DW 5936W 5A90r
+7020:F62C  word     w= 4 r= 0  103BW 522DW 5936W 688CW
+7020:F62E  word     w= 2 r= 3  4F0Fr 522DW 5A49W 5E8Er
+7020:F630  word     w= 3 r= 0  103BW 522DW 688CW
+7020:F632  word     w= 4 r= 0  103BW 522DW 5A49W 688CW
+7020:F634  word     w= 5 r= 0  103BW 2C14W 3209W 4117W 688CW
+7020:F636  word     w= 2 r= 1  103BW 3F71W 4291r
+7020:F638  word     w=11 r= 0  103BW 4117W 4172W 41CAW 4AC7W 4D81W 5083W 50CBW 5126W 5188W 576AW
+7020:F63A  word     w= 4 r= 0  103BW 522DW 58A1W 688CW
+7020:F63C  word     w= 3 r= 0  103BW 522DW 688CW
+7020:F63E  word     w= 2 r= 3  4E59r 522DW 58A1W 5E51r
+7020:F640  word     w= 1 r= 0  522DW
+7020:F642  word     w= 4 r= 0  103BW 3F71W 41CAW 688CW
+7020:F644  word     w= 6 r= 0  103BW 3F71W 41CAW 50CBW 5126W 5188W
+7020:F646  word     w= 7 r= 9  103BW 28E9W 3F71r 40BBW 40F6W 4AC7r 4B94W 4D81r 5083W 50CBr 5126r 5188r 572Cr
+7020:F648  word     w= 4 r= 1  103BW 3F71W 40F6r 4AC7W 572CW
+7020:F64A  word     w= 2 r= 4  103BW 40F6W 4291r 4366r 522Dr 6654r
+7020:F64C  word     w= 3 r= 0  103BW 4B94W 688CW
+7020:F64E  word     w= 3 r= 0  103BW 40BBW 4B94W
+7020:F650  word     w= 3 r= 3  103BW 4AA6r 4AC7W 4DBBr 51E3W
+7020:F652  word     w= 1 r= 1  103BW 4AA6r
+7020:F654  word     w= 1 r= 1  4AA6W 63C1r
+7020:F656  word     w= 2 r= 0  522DW 63C1W
+7020:F658  word     w= 1 r= 0  522DW
+7020:F65A  word     w= 2 r= 0  522DW 63C1W
+7020:F65C  word     w= 1 r= 1  522DW 63C1r
+7020:F660  word     w= 2 r= 1  522DW 63C1W
+7020:F662  word     w= 1 r= 1  522DW 63C1r
+7020:F664  word     w= 4 r= 0  103BW 522DW 63C1W 688CW
+7020:F666  word     w= 8 r= 2  4117W 4172W 41CAW 4291r 4366r 4AC7W 4B94W 522DW 572CW 576AW
+7020:F668  word     w= 5 r= 1  4172W 41CAW 4AC7W 4B94W 522DW 576Ar
+7020:F66A  word     w=10 r= 0  103BW 4117W 4172W 41CAW 4291W 4AC7W 4B94W 522DW 576AW 688CW
+7020:F66C  word     w= 4 r= 0  103BW 4AC7W 522DW 688CW
+7020:F66E  word     w= 7 r= 0  4117W 4172W 41CAW 4AC7W 4B94W 522DW 576AW
+7020:F670  word     w= 3 r= 0  4AC7W 4B94W 522DW
+7020:F672  word     w= 7 r= 0  4117W 4172W 41CAW 4AC7W 4B94W 522DW 576AW
+7020:F674  word     w= 6 r= 1  4117W 4172W 41CAW 4AC7W 4B94W 522DW 576Ar
+7020:F676  word     w= 3 r= 0  103BW 522DW 688CW
+7020:F678  word     w= 2 r= 2  4E03r 522DW 57F5W
+7020:F67A  word     w= 2 r= 0  522DW 57F5W
+7020:F67C  word     w= 1 r= 1  522DW 57F5r
+7020:F67E  word     w= 2 r= 0  522DW 57F5W
+7020:F680  word     w= 1 r= 1  522DW 57F5r
+7020:F682  word     w= 3 r= 0  103BW 57F5W 688CW
+7020:F684  word     w= 2 r= 1  522DW 57F5W
+7020:F686  word     w= 1 r= 1  522DW 57F5r
+7020:F688  word     w= 9 r= 0  103BW 28E9W 4291W 4D81W 5083W 5126W 572CW 576AW 688CW
+7020:F68A  word     w= 8 r= 1  103BW 4117W 4172W 41CAW 4AC7W 4B94W 572CW 576AW
+7020:F68C  word     w= 2 r= 7  103BW 2276r 2541r 271Cr 3F71r 4366r 522Dr 58A1r 688CW
+7020:F68E  word     w= 4 r= 0  103BW 4B94W 51E3W 688CW
+7020:F690  word     w= 2 r= 3  103BW 2048r 2117r 576Ar 688CW
+7020:F692  word     w= 2 r= 0  103BW 576AW
+7020:F694  word     w= 3 r= 0  103BW 576AW 688CW
+7020:F696  word     w= 3 r= 0  103BW 522DW 688CW
+7020:F748  word     w= 1 r= 1  688CW
+7020:F74A  word     w= 2 r= 1  103BW 4B94W
+?:('idx', 'si - 0x78d8')  byte     w= 0 r= 1  2C64r
+?:('idx', 'si')  byte     w= 0 r= 1  6425r
+es?:('idx', 'di')  byte     w= 1 r= 0  2C64W
