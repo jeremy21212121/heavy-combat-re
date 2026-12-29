@@ -87,7 +87,7 @@ I played this game as a kid, found it again on the [Internet Archive](https://ar
 3. **Dynamic analysis.** The game was booted in FreeDOS under QEMU: the monitor socket for screenshots and memory sampling, the GDB stub for breakpoints, and `-icount` to pin the CPU speed for the timing measurements.
 4. **File formats.** The PCX, RLE sprite, DWD sound and save-game formats were reverse-engineered from the game's own decoders and verified by exporting them with `export_assets.py`.
 
-I directed the work, reviewed it and wrote up the results; an AI coding agent did the bulk of the disassembly, measurement and tooling. It got the game's timing wrong the first time (assumed instead of measured), which was caught by noticing that the game speeds up in DOSBox. The measurements above are the corrected version.
+The analysis was a collaboration. I directed the work, reviewed it and wrote up these results; the bulk of the disassembly, measurement and tooling was done by an AI coding agent, **ZCode**, running the **[GLM-5.4](https://docs.z.ai/guides/llm/glm-5.4)** model from Z.ai. It got the game's timing wrong the first time (assumed instead of measured), which was caught by noticing that the game speeds up in DOSBox. The measurements above are the corrected version.
 
 ## Reproducing
 
@@ -116,3 +116,9 @@ The Ghidra step and the QEMU/FreeDOS virtual machine are described in [REPORT.md
 
 - Heavy Combat is © 1997 Scott Bias. This repository contains no game files, artwork or audio: only the analysis, the tooling, and screenshots of the game running.
 - The reconstruction covers 69 of the 225 routines and is not a buildable project. Every procedure and variable name is a descriptive guess; the originals are lost. Statements marked *(inferred)* in the report are conclusions rather than observations.
+
+## Credits
+
+- **Heavy Combat** was created by Scott Bias and released as shareware in 1997.
+- **MoonRock**, the language the game is written in, was created by Rowan Crowe.
+- **Analysis, tooling and write-up**: Jeremy Poole, with the ZCode coding agent powered by [GLM-5.4](https://docs.z.ai/guides/llm/glm-5.4) (Z.ai) doing the disassembly, the measurements and the tooling under direction and review.
